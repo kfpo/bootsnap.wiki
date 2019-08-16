@@ -1,1 +1,1 @@
-<a href="javascript:alert('XSS')">Click Me</a>
+[test](javascript:alert('XSS'))
