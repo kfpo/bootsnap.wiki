@@ -1,1 +1,0 @@
-[test](onclick:alert('XSS'))
