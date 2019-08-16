@@ -1,1 +1,1 @@
-[test](javascript:alert('XSS'))
+[test](onclick:alert('XSS'))
